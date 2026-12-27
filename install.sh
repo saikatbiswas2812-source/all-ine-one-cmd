@@ -4,10 +4,10 @@ set -Eeuo pipefail
 REPO="https://github.com/saikatbiswas2812-source/all-ine-one-cmd.git"
 BRANCH="main"
 DEFAULT_INSTALL_DIR="${HOME}/VaynxPanel"
-if [[ -d "${HOME}/Vaynx Panel/.git" && ! -e "${HOME}/VaynxPanel" ]]; then
-  DEFAULT_INSTALL_DIR="${HOME}/Vaynx Panel"
+if [[ -d "${HOME}/L4xxyHost/.git" && ! -e "${HOME}/VaynxPanel" ]]; then
+  DEFAULT_INSTALL_DIR="${HOME}/L4xxyHost"
 fi
-INSTALL_DIR="${VAYNX_PANEL_DIR:-${VAYNX_PANEL_DIR:-$DEFAULT_INSTALL_DIR}}"
+INSTALL_DIR="${VAYNX_PANEL_DIR:-${L4XXYHOST_DIR:-$DEFAULT_INSTALL_DIR}}"
 
 say() { printf '\n\033[1;36m[VAYNX PANEL]\033[0m %s\n' "$*"; }
 fail() { printf '\n\033[1;31m[ERROR]\033[0m %s\n' "$*" >&2; exit 1; }
@@ -32,7 +32,7 @@ if [[ -d "$INSTALL_DIR/.git" ]]; then
   git -C "$INSTALL_DIR" fetch origin "$BRANCH"
   git -C "$INSTALL_DIR" pull --ff-only origin "$BRANCH"
 elif [[ -e "$INSTALL_DIR" ]]; then
-  fail "$INSTALL_DIR already exists but is not a Git repository. Move it or set VAYNX PANEL_DIR to another path."
+  fail "$INSTALL_DIR already exists but is not a Git repository. Move it or set VAYNX_PANEL_DIR to another path."
 else
   say "Downloading Vaynx Panel from GitHub..."
   mkdir -p "$(dirname "$INSTALL_DIR")"
