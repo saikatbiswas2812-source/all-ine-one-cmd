@@ -3,7 +3,7 @@ set -Eeuo pipefail
 
 ROOT="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)"
 
-# Vaynx Panel Nightfall red horror terminal palette
+# Vaynx.exe Nightfall red horror terminal palette
 RED=$'\033[38;5;196m'
 GREEN="\033[38;5;120m"
 YELLOW="\033[38;5;221m"
@@ -18,7 +18,7 @@ RESET="\033[0m"
 draw_box() {
     echo -e "${PURPLE}╭──────────────────────────────────────────────────────────────────────╮${RESET}"
     echo -e "${PURPLE}│${RESET}                                                                      ${PURPLE}│${RESET}"
-    echo -e "${PURPLE}│${RESET}   ${MAGENTA}${BOLD}✦ VAYNX PANEL${RESET}   ${MUTED}/${RESET}   ${CYAN}${BOLD}THEME & EXTENSION STUDIO${RESET}                  ${PURPLE}│${RESET}"
+    echo -e "${PURPLE}│${RESET}   ${MAGENTA}${BOLD}✦ VAYNX.EXE${RESET}   ${MUTED}/${RESET}   ${CYAN}${BOLD}THEME & EXTENSION STUDIO${RESET}                  ${PURPLE}│${RESET}"
     echo -e "${PURPLE}│${RESET}   ${YELLOW}MADE BY VAYNX${RESET}  ${MUTED}•  PREMIUM SERVER CUSTOMIZATION${RESET}             ${PURPLE}│${RESET}"
     echo -e "${PURPLE}│${RESET}                                                                      ${PURPLE}│${RESET}"
     echo -e "${PURPLE}╰──────────────────────────────────────────────────────────────────────╯${RESET}"
@@ -32,7 +32,7 @@ pause() {
 install_blueprint() {
     local panel="/var/www/pterodactyl" major
     [[ -f "$panel/artisan" ]] || { status_msg ERROR "Pterodactyl Panel not found at $panel."; return 1; }
-    [[ "$EUID" -eq 0 ]] || { status_msg ERROR "Run VAYNX PANEL as root to install Blueprint."; return 1; }
+    [[ "$EUID" -eq 0 ]] || { status_msg ERROR "Run VAYNX.EXE as root to install Blueprint."; return 1; }
     for cmd in curl wget unzip npm node; do
         command -v "$cmd" >/dev/null 2>&1 || { status_msg ERROR "Missing required command: $cmd"; return 1; }
     done
@@ -92,10 +92,10 @@ while true; do
     echo -e "   ${YELLOW}[3]${RESET}  Extensions & Add-ons"
     echo ""
     echo -e "   ${MUTED}──────────────────────────────────────────────────────────────────────${RESET}"
-    echo -e "   ${RED}[0]${RESET}  Back to Vaynx Panel"
+    echo -e "   ${RED}[0]${RESET}  Back to Vaynx.exe"
     echo ""
 
-    read -r -p "$(echo -e "   ${CYAN}${BOLD}VAYNX PANEL ${MAGENTA}›${RESET} ")" main
+    read -r -p "$(echo -e "   ${CYAN}${BOLD}VAYNX.EXE ${MAGENTA}›${RESET} ")" main
 
     case $main in
         1)
@@ -179,7 +179,7 @@ while true; do
             clear
             draw_box
             echo ""
-            echo -e "${CYAN}Launching Vaynx Panel Theme Gallery...${RESET}"
+            echo -e "${CYAN}Launching Vaynx.exe Theme Gallery...${RESET}"
             bash "$ROOT/thame/thames.sh"
             pause
             ;;
@@ -188,7 +188,7 @@ while true; do
             clear
             draw_box
             echo ""
-            echo -e "${CYAN}Launching Vaynx Panel Extensions...${RESET}"
+            echo -e "${CYAN}Launching Vaynx.exe Extensions...${RESET}"
             bash "$ROOT/thame/Extension2.sh"
             pause
             ;;
