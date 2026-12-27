@@ -17,12 +17,12 @@ export default {
 
     const upstream = await fetch(INSTALLER_URL, {
       method: "GET",
-      headers: { "User-Agent": "L4xxyHost-Installer-Endpoint" },
+      headers: { "User-Agent": "VaynxPanel-Installer-Endpoint" },
       cf: { cacheTtl: 0, cacheEverything: false }
     });
 
     if (!upstream.ok) {
-      return new Response("L4xxyHost installer temporarily unavailable\n", {
+      return new Response("Vaynx Panel installer temporarily unavailable\n", {
         status: 502,
         headers: {
           "Content-Type": "text/plain; charset=utf-8",
