@@ -1,4 +1,4 @@
-name: L4xxyHost shell checks
+name: Vaynx Panel shell checks
 
 on:
   push:
