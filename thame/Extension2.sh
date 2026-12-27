@@ -7,7 +7,7 @@ set -u
 # ==========================================
 # 🎨 COLORS
 # ==========================================
-# VAYNX PANEL signature palette — obsidian, ruby, frost and muted silver.
+# VAYNX.EXE signature palette — obsidian, ruby, frost and muted silver.
 R=$'\033[38;5;196m'; G=$'\033[38;5;114m'; Y=$'\033[38;5;221m'
 B=$'\033[38;5;203m'; M=$'\033[38;5;197m'; C=$'\033[38;5;159m'
 W=$'\033[38;5;255m'; N=$'\033[0m'; D=$'\033[38;5;244m'
@@ -107,7 +107,7 @@ run_blueprint() {
     fi
 }
 
-get_title() { printf 'VAYNX PANEL / BLACK LABEL EXTENSION VAULT'; }
+get_title() { printf 'VAYNX.EXE / BLACK LABEL EXTENSION VAULT'; }
 
 # Draw a compact, responsive marketplace. No external UI dependencies.
 show_menu() {
@@ -128,7 +128,7 @@ show_menu() {
     done
 
     printf '\n  %s╭%*s╮%s\n' "$M" "$inner" '' "$N" | sed "s/ /━/g"
-    printf '  %s┃%s  %sVAYNX PANEL%s  %s/ /%s  %sTHE EXTENSION VAULT%s%*s%s┃%s\n' "$M" "$N" "$BW" "$N" "$D" "$N" "$BM" "$N" "$((inner-39))" '' "$M" "$N"
+    printf '  %s┃%s  %sVAYNX.EXE%s  %s/ /%s  %sTHE EXTENSION VAULT%s%*s%s┃%s\n' "$M" "$N" "$BW" "$N" "$D" "$N" "$BM" "$N" "$((inner-39))" '' "$M" "$N"
     printf '  %s┃%s  %sBLACK LABEL%s  %s◆%s  %sBLUEPRINT ECOSYSTEM%s%*s%s┃%s\n' "$M" "$N" "$BY" "$N" "$M" "$N" "$D" "$N" "$((inner-43))" '' "$M" "$N"
     printf '  %s╰%*s╯%s\n' "$M" "$inner" '' "$N" | sed "s/ /━/g"
 
@@ -159,13 +159,13 @@ show_menu() {
     printf '  %s┃%s  %b Installed%s   %b Available%s   %b Selected%s%*s%s┃%s\n' "$M" "$N" "$BG●" "$N" "$D○" "$N" "$BY◆" "$N" "$((inner-42))" '' "$M" "$N"
     printf '  %s╰%*s╯%s\n' "$M" "$inner" '' "$N" | sed "s/ /━/g"
     printf '\n  %s[I]%s INSTALL   %s[R]%s REMOVE   %s[A]%s SELECT ALL   %s[C]%s CLEAR   %s[0]%s BACK\n' "$BR" "$N" "$BR" "$N" "$BC" "$N" "$BC" "$N" "$D" "$N"
-    printf '  %sVAYNX PANEL%s %s›%s ' "$BC" "$N" "$BM" "$N"
+    printf '  %sVAYNX.EXE%s %s›%s ' "$BC" "$N" "$BM" "$N"
 }
 # 🔁 MAIN LOOP
 # ==========================================
 while true; do
     show_menu
-    read -r -p "$(echo -e "  ${BC}VAYNX PANEL ${BM}›${N} Select IDs or action: ")" choice
+    read -r -p "$(echo -e "  ${BC}VAYNX.EXE ${BM}›${N} Select IDs or action: ")" choice
 
     case $choice in
         0) echo -e "\n${M} Returning to Theme Studio...${N}"; exit 0 ;;
