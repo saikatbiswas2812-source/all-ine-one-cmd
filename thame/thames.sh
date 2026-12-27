@@ -12,6 +12,7 @@ names=(
   "catppuccindactyl" "crimsonabyss" "emeraldabyss" "nightadmin" "refreshtheme"
   "slice" "darkenate" "recolor" "bluetables" "ultradarkadmin" "xlpaneltheme"
   "lememtheme" "slate" "kaelixprime" "m3dactyl"
+  "starkstyle" "arixstyle" "hyperv2style"
 )
 
 pause(){ printf '\n  %sPress Enter to continue...%s' "$D" "$N"; read -r _ || true; }
@@ -50,7 +51,7 @@ while true; do
       pause
       ;;
     *)
-      if [[ "$choice" =~ ^([1-9]|1[0-9]|20)$ ]]; then
+      if [[ "$choice" =~ ^([1-9]|1[0-9]|2[0-3])$ ]]; then
         name="${names[$((choice-1))]}"
         header
         printf '\n  %sSELECTED THEME%s  %s%s%s\n' "$D" "$N" "$W$B" "$name" "$N"
@@ -121,7 +122,7 @@ while true; do
           *) echo -e "\n  ${R}Invalid action.${N}"; sleep 1 ;;
         esac
       else
-        echo -e "\n  ${R}Invalid choice. Enter 1-20 or 0.${N}"
+        echo -e "\n  ${R}Invalid choice. Enter 1-23 or 0.${N}"
         sleep 1
       fi
       ;;
