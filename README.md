@@ -47,12 +47,12 @@ On Ubuntu/Debian, run:
 bash <(curl -fsSL https://raw.githubusercontent.com/saikatbiswas2812-source/all-ine-one-cmd/main/install.sh)
 ```
 
-This clones or fast-forward-updates the repository under `~/Vaynx Panel` and launches the dashboard. It does **not** install Pterodactyl, Wings, Docker, Blueprint, or server services.
+This clones or fast-forward-updates the repository under `~/VaynxPanel` and launches the dashboard. It does **not** install Pterodactyl, Wings, Docker, Blueprint, or server services.
 
 Run repository checks after cloning:
 
 ```bash
-cd ~/Vaynx Panel
+cd ~/VaynxPanel
 bash tests/smoke.sh
 ```
 
