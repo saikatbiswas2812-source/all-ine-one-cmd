@@ -31,12 +31,7 @@ while true; do
   printf '\n'
   printf '  %s╭──────────────────────────────────────────────────────────────────────────────╮%s\n' "$PURPLE" "$NC"
   printf '  %s│%s                                                                              %s│%s\n' "$PURPLE" "$NC" "$PURPLE" "$NC"
-  printf '  %s│%s   %s██╗     ██╗  ██╗██╗  ██╗██╗   ██╗██╗   ██╗██╗  ██╗ ██████╗ ███████╗████████╗%s %s│%s\n' "$PURPLE" "$NC" "$PINK$BOLD" "$NC" "$PURPLE" "$NC"
-  printf '  %s│%s   %s██║     ██║  ██║╚██╗██╔╝╚██╗ ██╔╝╚██╗ ██╔╝██║  ██║██╔═══██╗██╔════╝╚══██╔══╝%s %s│%s\n' "$PURPLE" "$NC" "$PINK$BOLD" "$NC" "$PURPLE" "$NC"
-  printf '  %s│%s   %s██║     ███████║ ╚███╔╝  ╚████╔╝  ╚████╔╝ ███████║██║   ██║███████╗   ██║   %s %s│%s\n' "$PURPLE" "$NC" "$PINK$BOLD" "$NC" "$PURPLE" "$NC"
-  printf '  %s│%s   %s██║     ██╔══██║ ██╔██╗   ╚██╔╝    ╚██╔╝  ██╔══██║██║   ██║╚════██║   ██║   %s %s│%s\n' "$PURPLE" "$NC" "$PINK$BOLD" "$NC" "$PURPLE" "$NC"
-  printf '  %s│%s   %s███████╗██║  ██║██╔╝ ██╗   ██║      ██║   ██║  ██║╚██████╔╝███████║   ██║   %s %s│%s\n' "$PURPLE" "$NC" "$PINK$BOLD" "$NC" "$PURPLE" "$NC"
-  printf '  %s│%s   %s╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝   ╚═╝      ╚═╝   ╚═╝  ╚═╝ ╚═════╝ ╚══════╝   ╚═╝   %s %s│%s\n' "$PURPLE" "$NC" "$PINK$BOLD" "$NC" "$PURPLE" "$NC"
+  printf '  %s│%s       %sV A Y N X   P A N E L%s                                                       %s│%s\n' "$PURPLE" "$NC" "$PINK$BOLD" "$NC" "$PURPLE" "$NC"
   printf '  %s│%s                                                                              %s│%s\n' "$PURPLE" "$NC" "$PURPLE" "$NC"
   printf '  %s│%s       %sP R E M I U M   S E R V E R   C O N T R O L   S U I T E%s              %s│%s\n' "$PURPLE" "$NC" "$CYAN$BOLD" "$NC" "$PURPLE" "$NC"
   printf '  %s│%s       %s✦  MADE BY L4XXY  •  THEME STUDIO  •  EST. 2026%s                     %s│%s\n' "$PURPLE" "$NC" "$GOLD$BOLD" "$NC" "$PURPLE" "$NC"
@@ -58,10 +53,10 @@ while true; do
   printf '  %s│%s   %s[ 0 ]%s   %sEXIT CONTROL CENTER%s                                           %s│%s\n' "$PURPLE" "$NC" "$RED$BOLD" "$NC" "$MUTED" "$NC" "$PURPLE" "$NC"
   printf '  %s╰──────────────────────────────────────────────────────────────────────────────╯%s\n' "$PURPLE" "$NC"
   printf '\n'
-  read -r -p "$(printf '  %sL4XXYHOST%s %s›%s ' "$CYAN$BOLD" "$NC" "$PINK" "$NC")" choice
+  read -r -p "$(printf '  %sVAYNX PANEL%s %s›%s ' "$CYAN$BOLD" "$NC" "$PINK" "$NC")" choice
   case "$choice" in
     1) launch_themes ;;
-    0|q|quit|exit) printf '\n  %s✦ Thank you for choosing L4xxyHost. Made with pride by L4xxy.%s\n' "$GOLD" "$NC"; exit 0 ;;
+    0|q|quit|exit) printf '\n  %s✦ Thank you for choosing Vaynx Panel. Made with pride by Vaynx.%s\n' "$GOLD" "$NC"; exit 0 ;;
     *) printf '\n  %sInvalid option. Choose 1 or 0.%s\n' "$RED" "$NC"; sleep 1 ;;
   esac
 done
