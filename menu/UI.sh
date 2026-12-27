@@ -34,7 +34,7 @@ while true; do
   printf '  %s│%s       %sV A Y N X   P A N E L%s                                                       %s│%s\n' "$PURPLE" "$NC" "$PINK$BOLD" "$NC" "$PURPLE" "$NC"
   printf '  %s│%s                                                                              %s│%s\n' "$PURPLE" "$NC" "$PURPLE" "$NC"
   printf '  %s│%s       %sP R E M I U M   S E R V E R   C O N T R O L   S U I T E%s              %s│%s\n' "$PURPLE" "$NC" "$CYAN$BOLD" "$NC" "$PURPLE" "$NC"
-  printf '  %s│%s       %s✦  MADE BY L4XXY  •  THEME STUDIO  •  EST. 2026%s                     %s│%s\n' "$PURPLE" "$NC" "$GOLD$BOLD" "$NC" "$PURPLE" "$NC"
+  printf '  %s│%s       %s✦  MADE BY VAYNX  •  THEME STUDIO  •  EST. 2026%s                     %s│%s\n' "$PURPLE" "$NC" "$GOLD$BOLD" "$NC" "$PURPLE" "$NC"
   printf '  %s│%s                                                                              %s│%s\n' "$PURPLE" "$NC" "$PURPLE" "$NC"
   printf '  %s╰──────────────────────────────────────────────────────────────────────────────╯%s\n' "$PURPLE" "$NC"
   printf '\n'
