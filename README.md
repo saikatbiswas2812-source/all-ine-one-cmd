@@ -1,4 +1,4 @@
-# Vaynx Panel — Server & Panel Installer
+# Vaynx.exe — Server & Panel Installer
 
 A community-maintained toolkit for deploying and managing game-server infrastructure.
 
@@ -47,12 +47,12 @@ On Ubuntu/Debian, run:
 bash <(curl -fsSL https://raw.githubusercontent.com/saikatbiswas2812-source/all-ine-one-cmd/main/install.sh)
 ```
 
-This clones or fast-forward-updates the repository under `~/VaynxPanel` and launches the dashboard. It does **not** install Pterodactyl, Wings, Docker, Blueprint, or server services.
+This clones or fast-forward-updates the repository under `~/Vaynx.exe` and launches the dashboard. It does **not** install Pterodactyl, Wings, Docker, Blueprint, or server services.
 
 Run repository checks after cloning:
 
 ```bash
-cd ~/VaynxPanel
+cd ~/Vaynx.exe
 bash tests/smoke.sh
 ```
 
@@ -78,7 +78,7 @@ The Cloudflare Worker endpoint is provided in `cloudflare/worker.js`. It serves 
    ```bash
    curl -fsSL https://l4xxyhost.in
    ```
-   The response must begin with the Vaynx Panel installer shebang (`#!/usr/bin/env bash`).
+   The response must begin with the Vaynx.exe installer shebang (`#!/usr/bin/env bash`).
 
 **Not live yet:** committing these files does not grant access to your Cloudflare account or change DNS. The short command will work only after the Worker is deployed and the domain zone is active in Cloudflare.
 
