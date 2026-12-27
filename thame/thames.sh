@@ -22,8 +22,8 @@ is_installed(){ [[ -d "$PANEL_DIR/storage/extensions/$1" ]]; }
 header(){
   clear
   printf '\n  %s╔══════════════════════════════════════════════════════════════════════╗%s\n' "$R" "$N"
-  printf '  %s║%s  %s☠ L4XXYHOST%s  %s/  NIGHTFALL THEME VAULT%s                         %s║%s\n' "$R" "$N" "$M$B" "$N" "$D" "$N" "$R" "$N"
-  printf '  %s║%s  %sMADE BY L4XXY%s  %s•  PREMIUM PANEL THEMES%s                      %s║%s\n' "$R" "$N" "$Y$B" "$N" "$D" "$N" "$R" "$N"
+  printf '  %s║%s  %s☠ VAYNX PANEL%s  %s/  NIGHTFALL THEME VAULT%s                         %s║%s\n' "$R" "$N" "$M$B" "$N" "$D" "$N" "$R" "$N"
+  printf '  %s║%s  %sMADE BY VAYNX%s  %s•  PREMIUM PANEL THEMES%s                      %s║%s\n' "$R" "$N" "$Y$B" "$N" "$D" "$N" "$R" "$N"
   printf '  %s╚══════════════════════════════════════════════════════════════════════╝%s\n' "$R" "$N"
   printf '  %sHOST%s %s%s%s   %sUSER%s %s%s%s   %sTIME%s %s%s%s\n' "$D" "$N" "$W" "$(hostname)" "$N" "$D" "$N" "$W" "$(whoami)" "$N" "$D" "$N" "$W" "$(date +'%H:%M')" "$N"
 }
@@ -43,7 +43,7 @@ show_gallery(){
 
 while true; do
   show_gallery
-  read -r -p "$(printf '  %sL4XXYHOST%s %s›%s Select theme number/action: ' "$C$B" "$N" "$M" "$N")" choice
+  read -r -p "$(printf '  %sVAYNX PANEL%s %s›%s Select theme number/action: ' "$C$B" "$N" "$M" "$N")" choice
   case "$choice" in
     0) exit 0 ;;
     i|I|r|R)
